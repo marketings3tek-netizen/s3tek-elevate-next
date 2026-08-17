@@ -1,0 +1,1 @@
+import Link from 'next/link';export default function NotFound(){return <main><section className="pageHero"><div className="wrap"><div className="eyebrow">404</div><h1>That page doesn't exist.</h1><p className="lede" style={{marginTop:25}}>The route moved. The ambition didn't.</p><Link className="btn" href="/" style={{marginTop:30}}>Back home →</Link></div></section></main>}
